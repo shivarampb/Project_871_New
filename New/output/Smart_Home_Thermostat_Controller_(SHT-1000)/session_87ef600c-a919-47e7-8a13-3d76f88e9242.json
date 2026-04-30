@@ -1,0 +1,13 @@
+{
+  "session_id": "87ef600c-a919-47e7-8a13-3d76f88e9242",
+  "documents": {
+    "PSAC": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "NameError: name 'SECTION_TEMPLATE' is not defined",
+      "partial_content": "",
+      "failed_at": "2026-04-25T01:47:18.330630"
+    }
+  },
+  "project_info": {}
+}

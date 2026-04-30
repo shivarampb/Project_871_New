@@ -1,0 +1,13 @@
+{
+  "session_id": "1892e264-2b15-49af-a268-e372e485f5df",
+  "documents": {
+    "PSAC": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-24T14:38:33.110677"
+    }
+  },
+  "project_info": {}
+}

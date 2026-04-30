@@ -1,0 +1,13 @@
+{
+  "session_id": "fd874f69-4a8d-4139-b36c-e3e82e5352f1",
+  "documents": {
+    "PSAC": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "All configured LLM providers failed or exhausted quota.",
+      "partial_content": "",
+      "failed_at": "2026-04-25T00:55:24.524600"
+    }
+  },
+  "project_info": {}
+}

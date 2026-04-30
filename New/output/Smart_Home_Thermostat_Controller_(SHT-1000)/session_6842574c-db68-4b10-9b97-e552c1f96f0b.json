@@ -1,0 +1,13 @@
+{
+  "session_id": "6842574c-db68-4b10-9b97-e552c1f96f0b",
+  "documents": {
+    "PSAC": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "All configured LLM providers failed or exhausted quota.",
+      "partial_content": "# Plan for Software Aspects of Certification (PSAC)\n**Project:** Smart Home Thermostat Controller (SHT-1000)\n**Document ID:** SHT-PSAC-001\n**Version:** 1.0\n**Date:** March 5, 2024\n**Developer:** Data Patterns\n**Cert Authority:** CEMILAC\n**Design Assurance Level (DAL):** A\n\n---\n\n# 1. Purpose\n\nThe purpose of this Plan for Software Aspects of Certification (PSAC",
+      "failed_at": "2026-04-24T17:02:36.910668"
+    }
+  },
+  "project_info": {}
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"D:\\\\Hackathon\\\\Project_871\\\\New\" -type f \\\\\\( -name \"*.py\" -o -name \"*.tsx\" -o -name \"*.ts\" -o -name \"*.json\" -o -name \"*.txt\" -o -name \"*.html\" -o -name \"*.css\" -o -name \"*.js\" \\\\\\) -exec ls -lh {} \\\\;)",
+      "Bash(awk '{print $9, \"\\(\" $5 \"\\)\"}')",
+      "Bash(find \"D:\\\\Hackathon\\\\Project_871\\\\Current\" -type f \\\\\\( -name \"*.py\" -o -name \"*.html\" -o -name \"*.txt\" -o -name \"*.json\" -o -name \"*.md\" \\\\\\) ! -path \"*/.git/*\" ! -path \"*/__pycache__/*\" -exec ls -lh {} \\\\;)",
+      "Bash(python -c \"from agents.orchestrator import OrchestratorAgent, ALL_AGENTS; print\\('Agents loaded:', len\\(ALL_AGENTS\\)\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(python -m pytest tests/test_context_registry.py -v)",
+      "Bash(python -m pytest tests/test_orchestrator.py -v)",
+      "Bash(python -m pytest tests/test_orchestrator.py tests/test_context_registry.py -v --tb=short)",
+      "Bash(python -m pytest tests/test_air_gap.py -v --tb=short)",
+      "Bash(python -m pytest tests/ -v --tb=short)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(python -m uvicorn main:app --port 8000 --timeout-graceful-shutdown 1)",
+      "Bash(curl -s http://localhost:8000/api/health)",
+      "Bash(kill %1)",
+      "Bash(curl -s \"http://localhost:8000/api/generation-plan?docs=PSAC,SDP,SVP,SRS,SDS,SAS&dal=A\")",
+      "Bash(python -m json.tool)",
+      "Bash(xargs grep *)",
+      "Bash(python -c \"from agents.orchestrator import ALL_AGENTS, AGENT_MAP; print\\(f'Total agents: {len\\(ALL_AGENTS\\)}'\\); print\\('Agent IDs:', [a.doc_id for a in ALL_AGENTS]\\)\")"
+    ]
+  }
+}

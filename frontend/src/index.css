@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #080d1a;
+  color: #e2e8f0;
+}
+
+/* Wizard page deep background */
+.wizard-bg {
+  background-color: #080d1a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #1F3964; }
+::-webkit-scrollbar-thumb { background: #3860a0; border-radius: 3px; }
+
+/* Markdown preview styles */
+.markdown-preview h1 { @apply text-xl font-bold text-accent mt-4 mb-2 border-b border-navy-700 pb-1; }
+.markdown-preview h2 { @apply text-lg font-semibold text-accent mt-3 mb-1; }
+.markdown-preview h3 { @apply text-base font-medium text-blue-300 mt-2 mb-1; }
+.markdown-preview p  { @apply text-sm text-gray-300 mb-2 leading-relaxed; }
+.markdown-preview ul { @apply list-disc list-inside text-sm text-gray-300 mb-2 space-y-1; }
+.markdown-preview table { @apply w-full text-xs border-collapse mb-3; }
+.markdown-preview th  { @apply bg-navy-800 text-accent font-semibold px-2 py-1 border border-navy-700 text-left; }
+.markdown-preview td  { @apply px-2 py-1 border border-navy-700 text-gray-300; }
+.markdown-preview tr:nth-child(even) td { @apply bg-navy-900; }
+.placeholder-highlight { @apply text-orange font-semibold italic; }

@@ -1,0 +1,48 @@
+{
+  "session_id": "d82ba0f0-2cbc-4599-81fb-95fd7930f6da",
+  "documents": {
+    "SVP": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:34.178673"
+    },
+    "SQAP": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:34.188997"
+    },
+    "SCMP": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:34.200654"
+    },
+    "SCS": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:36.470999"
+    },
+    "SRS": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:36.581782"
+    },
+    "SDS": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "LocalProtocolError: Illegal header value b'Bearer '",
+      "partial_content": "",
+      "failed_at": "2026-04-23T09:46:38.656287"
+    }
+  },
+  "project_info": {}
+}

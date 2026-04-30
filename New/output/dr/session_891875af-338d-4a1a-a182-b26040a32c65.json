@@ -1,0 +1,13 @@
+{
+  "session_id": "891875af-338d-4a1a-a182-b26040a32c65",
+  "documents": {
+    "PSAC": {
+      "versions": [],
+      "status": "failed",
+      "last_error": "Generation timed out after 5 minutes.",
+      "partial_content": "# Plan for Software Aspects of Certification (PSAC)\n\n**Project:** dr  \n**Aircraft:** rs  \n**Design Assurance Level:** A  \n**Document Number:** dr-PSAC-001  \n**Version:** 1.0  \n**Date:** October 26, 2023  \n**Developing Organisation:** Data Patterns (India) Limited, Avionics Software Certification Division  \n**Certifying Authority:** CEMILAC\n\n---\n\n## 1. Purpose\nThis Plan for Software Aspects of Certification (PSAC) defines the strategy and means of compliance for the development and verification of the **dr** project software in accordance with DO-178C, *Software Considerations in Airborne Systems and Equipment Certification*. This document establishes the software life cycle, the software development environment, and the plans for achieving Design Assurance Level (DAL) A compliance for the catastrophic failure conditions associated with the **rs** aircraft system.\n\n## 2. Scope\nThis PSAC covers the complete software life cycle for the **dr** avionics software, including requirements, design, implementation, integration, and verification activities. It defines the coordination between Data",
+      "failed_at": "2026-04-29T15:23:33.152994"
+    }
+  },
+  "project_info": {}
+}
